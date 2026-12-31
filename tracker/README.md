@@ -6,3 +6,8 @@
 - `ganancia_mxn`: neto (lo cobrado menos lo apostado). En una apuesta gratis es solo lo cobrado.
 - `mi_prob`: la probabilidad que le dio el análisis antes del partido.
 - Alerta: cualquier apuesta de 300 MXN o más se marca en `notas`.
+
+## Presupuesto
+
+- Presupuesto inicial: 462 MXN (a partir del 31/12/2026).
+- `depositos.csv` registra cada depósito y retiro en cada casa.

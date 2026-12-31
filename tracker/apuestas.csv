@@ -1,11 +1,2 @@
 id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,notas
-1,2026-12-30,Draftea,NCAAF,"PSU +3.5 ✓ | Kentucky menos de 23.5 ✓ | Menos de 46.5 ✗ (47)",3.02,50,normal,~30%,perdida,-50,Perdió por 1 punto
-2,2026-12-30,Draftea,Mixto,"Parlay de 7 patas; falló Newcastle",14.00,30,normal,,perdida,-30,
-3,2026-12-30,Playdoit,Futbol,"Chelsea más faltas | Coventry más a puerta | Forest más remates | Palace más fueras de juego | Man United más fueras de juego | Arsenal más fueras de juego",144.41,10,normal,~2%,por_confirmar,,Se ofrecía cerrar en $132.59: confirmar si se cerró
-4,2026-12-30,Playdoit,NBA,"Boston gana ✓ | New York gana ✓ | PHI-PHX más de 215.5 ✓ | Houston gana ✗ (105-106)",3.92,30,normal,~50%,perdida,-30,
-5,2026-12-30,Playdoit,NBA,"Tatum más de 7.5 triples intentados ✓ (8) | Mikal Bridges más de 5.5 triples intentados ✓ (6) | Sengun más de 2.5 triples intentados ✗ (2) | Booker más de 6.5 triples intentados ✓ (9)",8.19,20.39,promo (bono $11),,perdida,-20.39,
-6,2026-12-30,Draftea,NBA,"New York gana ✓ | Brunson menos de 2.5 triples ✓ (1) | Houston gana ✗ | Podziemski más de 2.5 triples ✓ (6)",8.36,14,normal,,perdida,-14,
-7,2026-12-30,Draftea,NBA,"New York gana ✓ | Houston gana ✗",2.26,66,normal,~50%,por_confirmar,,Se ofrecía cerrar en $86.14: confirmar si se cerró
-8,2026-12-30,Draftea,NBA,"Houston gana ✗ | Podziemski 15+ puntos ✓ (26) | Podziemski menos de 9.5 rebotes + asistencias ✓ (6) | Sengun más de 31.5 puntos + rebotes ✗ (27) | Sengun menos de 7.5 asistencias ✗ (9)",19.18,38,normal,~3%,perdida,-38,
-9,2026-12-30,Draftea,NBA,"Houston gana ✗ | 2.º cuarto menos de 55.5 ✓ | Podziemski más de 4.5 triples ✓ (6) | Amen Thompson menos de 24.5 puntos + rebotes ✓ (22)",10.33,50,normal,~27%,perdida,-50,Solo falló Houston
-10,2026-12-31,Draftea,NBA,"San Antonio gana | San Antonio más de 105.5 | Castle 2+ triples | Wemby más de 13.5 rebotes + asistencias | Champagnie 2+ triples",4.97,100,apuesta gratis,~19%,pendiente,,SAS @ CHA
+1,2026-12-31,Draftea,NBA,San Antonio gana | San Antonio más de 105.5 | Castle 2+ triples | Wemby más de 13.5 rebotes + asistencias | Champagnie 2+ triples,4.97,100,apuesta gratis,~19%,pendiente,,SAS @ CHA

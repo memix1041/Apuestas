@@ -10,7 +10,7 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 9,2026-12-31,Draftea,NBA,"Gobert más de 2.5 asistencias | Gobert más de 25.5 puntos + rebotes + asistencias (en vivo, 2.º cuarto)",2.76,60,normal (de ganancias de apuesta gratis),~37%,ganada,105.60,"Gobert 14 puntos, 11 rebotes, 3 asistencias (28). Cobró 165.60"
 10,2026-12-31,Playdoit,NBA,"Minnesota +3.5 (en vivo, tras la 5.ª falta de Jokic)",2.15,46.80,normal,~48%,perdida,-46.80,ID 5841492623. DEN 123-114
 11,2026-12-31,Playdoit,NBA,Sabonis más de 9.5 rebotes | Randle más de 17.5 | Demin 1+ triple | Acuff más de 4.5 asistencias | Brooklyn más de 108.5,3.40,30,normal,~38%,ganada,36.04,"BKN 129-105. Pata de Sabonis anulada (lesión, 7 rebotes en 15 min); el resto pegó. Recalculado, cobró 66.04"
-12,2026-12-31,Draftea,NBA,Luka 5+ triples | D. Mitchell 8+ asistencias | Hart 8+ rebotes | Brunson más de 26.5,14.95,39,"normal (boost 20%, del saldo del casino)",~6%,pendiente,,Sin boost 12.46x. Paga 583.05
+12,2026-12-31,Draftea,NBA,Luka 5+ triples | D. Mitchell 8+ asistencias | Hart 8+ rebotes | Brunson más de 26.5,14.95,39,"normal (boost 20%, del saldo del casino)",~6%,perdida,-39,Luka 5 triples ✓; Davion Mitchell 7 ast ✗; Hart 2 reb ✗; Brunson 24 ✗
 13,2026-12-31,Draftea,NFL,Chase Brown más de 11.5 acarreos | Perine más de 8.5 acarreos,3.53,30,normal,~10%,pendiente,,Paga 105.90
 14,2026-12-31,Draftea,NFL,Chase Brown touchdown | Perine touchdown,3.51,20,normal,~8%,pendiente,,Paga 70.20
 15,2026-12-31,Draftea,NFL,1.ª mitad menos de 32.5 | Bengals -6.5 | Higgins 70+ yardas | Burrow menos de 24.5 completos | Lane 40+ yardas | Hill 20+ yardas,21.58,20,normal,~3%,pendiente,,Paga 431.60
@@ -18,5 +18,5 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 17,2026-12-31,Draftea,NFL,Chase Brown touchdown | Burrow 3+ pases de touchdown,3.28,50,normal,~13%,pendiente,,Paga 164.00
 18,2026-12-31,Draftea,NBA,Grimes más de 11.5 | LaRavia más de 13.5 | Mikal Bridges 13+ | Brunson 25+ | Towns 19+,17.84,15,"normal (boost 35%, puntos)",~7%,pendiente,,Sin boost 13.21x. Paga 267.60
 19,2026-12-31,Draftea,NFL,Burrow anota touchdown (corriendo),4.41,25,normal,~33%,pendiente,,Paga 110.25
-20,2026-12-31,Draftea,NBA,Hartenstein 1+ triple,2.65,60,normal,~55%,pendiente,,Paga 159.00
-21,2026-12-31,Playdoit,NBA,"SGA más de 1.5 triples | OKC gana | SGA más de 30.5 | Mara más de 7.5 rebotes (en vivo, 3.er cuarto)",5.00,46.04,normal,~10%,pendiente,,Paga 230.20
+20,2026-12-31,Draftea,NBA,Hartenstein 1+ triple,2.65,60,normal,~55%,perdida,-60,"Hartenstein 0-1 en triples, 5 faltas"
+21,2026-12-31,Playdoit,NBA,"SGA más de 1.5 triples | OKC gana | SGA más de 30.5 | Mara más de 7.5 rebotes (en vivo, 3.er cuarto)",5.00,46.04,normal,~10%,perdida,-46.04,SGA 40 pts y 2 triples ✓; OKC 114-109 ✓; Mara 7 rebotes ✗ (faltó 1)

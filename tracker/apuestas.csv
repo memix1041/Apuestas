@@ -22,3 +22,5 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 21,2026-12-31,Playdoit,NBA,"SGA más de 1.5 triples | OKC gana | SGA más de 30.5 | Mara más de 7.5 rebotes (en vivo, 3.er cuarto)",5.00,46.04,normal,~10%,perdida,-46.04,SGA 40 pts y 2 triples ✓; OKC 114-109 ✓; Mara 7 rebotes ✗ (faltó 1)
 22,2026-12-31,Draftea,NFL,Burrow anota el primer touchdown,23.49,5,normal,~3%,perdida,-5,
 23,2026-12-31,Draftea,NFL,Higgins anota el primer touchdown,6.40,5,normal,~12%,perdida,-5,
+24,2026-12-31,Draftea (otra cuenta),NBA,Gillespie menos de 2.5 triples | Luka 32+ | LaRavia 1+ triple,4.27,50,normal,,ganada,163.50,"Gillespie 2, Luka 36, LaRavia 2. Cobró 213.50"
+25,2026-12-31,Draftea (otra cuenta),NBA,Booker (mercado por confirmar) | Towns | 3.ª pata NYK,4.89,50,normal,,pendiente,,"Paga 244.50. Booker terminó 37 pts, 9 ast, 6 reb"

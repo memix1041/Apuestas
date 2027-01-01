@@ -4,3 +4,4 @@ id,fecha,casa,movimiento,monto_mxn,notas
 3,2026-12-31,Draftea,retiro,165.60,Retiro de la ganancia de la #9 (en proceso)
 4,2026-12-31,Playdoit,retiro,225.67,Recibe 223.41 (1% de comisión). Deja 30 para blackjack
 5,2026-12-31,Draftea,deposito,100,"Para las #18, #19 y #20"
+6,2027-01-01,Stake,retiro,400,Ganancia del blackjack (bono de 100)

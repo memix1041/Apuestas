@@ -11,3 +11,7 @@
 
 - Presupuesto inicial: 462 MXN (a partir del 31/12/2026).
 - `depositos.csv` registra cada depósito y retiro en cada casa.
+
+## Casino
+
+- `casino.csv` lleva aparte las jugadas de casino (blackjack, etc.), para no mezclarlas con las apuestas deportivas.

@@ -25,3 +25,4 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 24,2026-12-31,Draftea (otra cuenta),NBA,Gillespie menos de 2.5 triples | Luka 32+ | LaRavia 1+ triple,4.27,50,normal,,ganada,163.50,"Gillespie 2, Luka 36, LaRavia 2. Cobró 213.50"
 25,2026-12-31,Draftea (otra cuenta),NBA,Booker más de 28.5 | Towns | 3.ª pata NYK,4.89,50,normal,,ganada,194.50,Booker 37 ✓. Cobró 244.50
 26,2027-01-01,Draftea,Fútbol,Wolves gana o empata | Wolves anota 1+ | Al Ahli anota 1+ | Al Ahli gana o empata,2.15,47,normal,~46%,perdida,-47,Millwall 2-0 Wolves ✗ (Wolves no anotó); Al Ahli ganaba 2-1 al 51′
+27,2027-01-01,Playdoit,Fútbol,"Al Nassr-Al Hilal 1.ª mitad 0-0 (en vivo, min 8) | Leeds-Everton 1.ª mitad 0-0",7.95,45,normal,~10%,pendiente,,Paga 357.96

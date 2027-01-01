@@ -6,17 +6,19 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 5,2026-12-31,Winpot,NBA,Wemby doble-doble | Cleveland gana + Harden más de 4.5 asistencias + Garland más de 3.5 asistencias | Orlando +10.5 + Oubre más de 7.5 + Bane más de 11.5 + Nembhard más de 4.5 asistencias | Minnesota +10.5 + McDaniels más de 3.5 rebotes + Gobert más de 7.5 rebotes + McDaniels más de 11.5 | Lakers ganan + Reaves más de 14.5 + Luka más de 5.5 asistencias | Phoenix +10.5 + Booker más de 19.5 + Towns más de 9.5 rebotes + Towns más de 14.5,21.00,30,normal,~1%,ganada,661.31,Pegaron los 6 bloques. No aceptó el cash-out de 170. Cobró 691.31
 6,2026-12-31,Playdoit,NBA,Jokic doble-doble | DEN-MIN 1.er cuarto más de 53.5,2.00,51.79,normal,~48%,ganada,51.79,ID 5841290351. Jokic 19 puntos y 10 rebotes; 1.er cuarto 57. Cobró 103.58
 7,2026-12-31,Playdoit,NBA,Gobert más de 4.5 tiros libres intentados | Cleveland gana (en vivo),2.37,25,normal,~44%,ganada,34.37,ID 5841298084. Gobert 6 tiros libres intentados; CLE 135-123. Cobró 59.37
-8,2026-12-31,Draftea,Mixto,MIA-OKC más de 217.5 | Lakers ganan 1.ª mitad | Bengals -0.5 | Chase Brown 10+ yardas por tierra | Burrow 1+ yarda por pase (promo) | Brissett 20+ pases completos,6.04,97,normal (de ganancias de apuesta gratis),~25%,pendiente,,Paga 585.88
+8,2026-12-31,Draftea,Mixto,MIA-OKC más de 217.5 | Lakers ganan 1.ª mitad | Bengals -0.5 | Chase Brown 10+ yardas por tierra | Burrow 1+ yarda por pase (promo) | Brissett 20+ pases completos,6.04,97,normal (de ganancias de apuesta gratis),~25%,perdida,-97,MIA-OKC 223 ✓; LAL 1.ª mitad ✓; Brissett 23 ✓; Burrow ✓; Chase Brown 4 acarreos ✗
 9,2026-12-31,Draftea,NBA,"Gobert más de 2.5 asistencias | Gobert más de 25.5 puntos + rebotes + asistencias (en vivo, 2.º cuarto)",2.76,60,normal (de ganancias de apuesta gratis),~37%,ganada,105.60,"Gobert 14 puntos, 11 rebotes, 3 asistencias (28). Cobró 165.60"
 10,2026-12-31,Playdoit,NBA,"Minnesota +3.5 (en vivo, tras la 5.ª falta de Jokic)",2.15,46.80,normal,~48%,perdida,-46.80,ID 5841492623. DEN 123-114
 11,2026-12-31,Playdoit,NBA,Sabonis más de 9.5 rebotes | Randle más de 17.5 | Demin 1+ triple | Acuff más de 4.5 asistencias | Brooklyn más de 108.5,3.40,30,normal,~38%,ganada,36.04,"BKN 129-105. Pata de Sabonis anulada (lesión, 7 rebotes en 15 min); el resto pegó. Recalculado, cobró 66.04"
 12,2026-12-31,Draftea,NBA,Luka 5+ triples | D. Mitchell 8+ asistencias | Hart 8+ rebotes | Brunson más de 26.5,14.95,39,"normal (boost 20%, del saldo del casino)",~6%,perdida,-39,Luka 5 triples ✓; Davion Mitchell 7 ast ✗; Hart 2 reb ✗; Brunson 24 ✗
-13,2026-12-31,Draftea,NFL,Chase Brown más de 11.5 acarreos | Perine más de 8.5 acarreos,3.53,30,normal,~10%,pendiente,,Paga 105.90
-14,2026-12-31,Draftea,NFL,Chase Brown touchdown | Perine touchdown,3.51,20,normal,~8%,pendiente,,Paga 70.20
-15,2026-12-31,Draftea,NFL,1.ª mitad menos de 32.5 | Bengals -6.5 | Higgins 70+ yardas | Burrow menos de 24.5 completos | Lane 40+ yardas | Hill 20+ yardas,21.58,20,normal,~3%,pendiente,,Paga 431.60
-16,2026-12-31,Draftea,NFL,Higgins 50+ yardas | Chase 80+ yardas | Flowers 6+ recepciones | Andrews 3+ recepciones | Lane 50+ yardas | Hill 10+ yardas,13.49,20,normal,~4%,pendiente,,Paga 269.80
-17,2026-12-31,Draftea,NFL,Chase Brown touchdown | Burrow 3+ pases de touchdown,3.28,50,normal,~13%,pendiente,,Paga 164.00
-18,2026-12-31,Draftea,NBA,Grimes más de 11.5 | LaRavia más de 13.5 | Mikal Bridges 13+ | Brunson 25+ | Towns 19+,17.84,15,"normal (boost 35%, puntos)",~7%,pendiente,,Sin boost 13.21x. Paga 267.60
-19,2026-12-31,Draftea,NFL,Burrow anota touchdown (corriendo),4.41,25,normal,~33%,pendiente,,Paga 110.25
+13,2026-12-31,Draftea,NFL,Chase Brown más de 11.5 acarreos | Perine más de 8.5 acarreos,3.53,30,normal,~10%,perdida,-30,Brown 4 acarreos ✗; Perine 8 ✗
+14,2026-12-31,Draftea,NFL,Chase Brown touchdown | Perine touchdown,3.51,20,normal,~8%,perdida,-20,Brown sin touchdown
+15,2026-12-31,Draftea,NFL,1.ª mitad menos de 32.5 | Bengals -6.5 | Higgins 70+ yardas | Burrow menos de 24.5 completos | Lane 40+ yardas | Hill 20+ yardas,21.58,20,normal,~3%,perdida,-20,Lane 26 yardas ✗ (Higgins 106 ✓)
+16,2026-12-31,Draftea,NFL,Higgins 50+ yardas | Chase 80+ yardas | Flowers 6+ recepciones | Andrews 3+ recepciones | Lane 50+ yardas | Hill 10+ yardas,13.49,20,normal,~4%,perdida,-20,"Higgins 106 ✓, Chase 185 ✓, Flowers 7 ✓, Hill 53 ✓; Andrews 2 ✗, Lane 26 ✗"
+17,2026-12-31,Draftea,NFL,Chase Brown touchdown | Burrow 3+ pases de touchdown,3.28,50,normal,~13%,perdida,-50,Burrow 4 pases de TD ✓; Brown sin touchdown ✗
+18,2026-12-31,Draftea,NBA,Grimes más de 11.5 | LaRavia más de 13.5 | Mikal Bridges 13+ | Brunson 25+ | Towns 19+,17.84,15,"normal (boost 35%, puntos)",~7%,perdida,-15,"Grimes 12 ✓, LaRavia 16 ✓, Mikal 15 ✓, Towns 24 ✓; Brunson 24 ✗ (faltó 1)"
+19,2026-12-31,Draftea,NFL,Burrow anota touchdown (corriendo),4.41,25,normal,~33%,perdida,-25,Burrow no anotó corriendo
 20,2026-12-31,Draftea,NBA,Hartenstein 1+ triple,2.65,60,normal,~55%,perdida,-60,"Hartenstein 0-1 en triples, 5 faltas"
 21,2026-12-31,Playdoit,NBA,"SGA más de 1.5 triples | OKC gana | SGA más de 30.5 | Mara más de 7.5 rebotes (en vivo, 3.er cuarto)",5.00,46.04,normal,~10%,perdida,-46.04,SGA 40 pts y 2 triples ✓; OKC 114-109 ✓; Mara 7 rebotes ✗ (faltó 1)
+22,2026-12-31,Draftea,NFL,Burrow anota el primer touchdown,23.49,5,normal,~3%,perdida,-5,
+23,2026-12-31,Draftea,NFL,Higgins anota el primer touchdown,6.40,5,normal,~12%,perdida,-5,

@@ -28,3 +28,5 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 27,2027-01-01,Playdoit,Fútbol,"Al Nassr-Al Hilal 1.ª mitad 0-0 (en vivo, min 8) | Leeds-Everton 1.ª mitad 0-0",7.95,45,normal,~10%,perdida,-45,Al Hilal anotó en la 1.ª mitad (ganó 1-0 en casa de Al Nassr)
 28,2027-01-01,Playdoit,College football,Iowa más de 11.5 puntos en la 1.ª mitad (vs Notre Dame),2.32,43,normal,,ganada,56.76,Iowa hizo 14 en la 1.ª mitad. Cobró ~100
 29,2027-01-01,Playdoit,College football,"Iowa +6.5 vs Notre Dame (en vivo, 21-21 en el 3.er cuarto)",2.10,50,normal,~58%,pendiente,,Paga 105
+30,2027-01-01,Draftea,NBA,Wemby 12+ rebotes | Vassell más de 7.5 R+A | Wemby 2+ triples (misión),4.49,50,normal,~24%,perdida,-50,SAS 120-101. Wemby 10 reb y 1 triple en 28 min; Vassell 2 R+A
+31,2027-01-01,Draftea,NBA,Spurs menos de 116.5 | Raptors menos de 115.5 | 76ers menos de 122.5 | Dallas menos de 104.5 (misión; patas y momio por confirmar),7.9,50,normal,~12%,perdida,-50,Spurs anotaron 120

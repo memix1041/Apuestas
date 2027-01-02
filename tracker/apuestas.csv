@@ -32,3 +32,4 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 31,2027-01-01,Draftea,NBA,Spurs menos de 116.5 | Raptors menos de 115.5 | 76ers menos de 122.5 | Dallas menos de 104.5 (misión; patas y momio por confirmar),7.9,50,normal,~12%,perdida,-50,Spurs anotaron 120
 32,2027-01-01,Draftea,NBA,Black 4+ reb | LeBron 15+ pts | LeBron 6+ ast | Sengun 9+ reb (misión),5.47,50,normal,~26%,perdida,-50,"Black 6 ✓, LeBron 17/11/11 ✓✓, Sengun 7 reb ✗"
 33,2027-01-01,Draftea,NBA,Murray-Boyles 7+ reb | Bane más de 25.5 PRA | Ware 10+ reb | Markkanen más de 27.5 PRA (misión),8.23,50,normal,~15%,perdida,-50,"Bane 30 ✓, Ware 11 ✓; Murray-Boyles 5 reb ✗ (anotó 28), Markkanen 16 PRA ✗"
+34,2027-01-02,Draftea,Fútbol,Brighton 17+ tiros | Atlético 15+ tiros | Al Fayha-Al Riyadh más de 1.5 goles (por confirmar si quitó la 3.ª),3.31,60,normal,~29%,pendiente,,Paga ~198.60 con las 3 patas

@@ -34,3 +34,4 @@ id,fecha,casa,deporte,patas,momio,monto_mxn,tipo,mi_prob,resultado,ganancia_mxn,
 33,2027-01-01,Draftea,NBA,Murray-Boyles 7+ reb | Bane más de 25.5 PRA | Ware 10+ reb | Markkanen más de 27.5 PRA (misión),8.23,50,normal,~15%,perdida,-50,"Bane 30 ✓, Ware 11 ✓; Murray-Boyles 5 reb ✗ (anotó 28), Markkanen 16 PRA ✗"
 34,2027-01-02,Draftea,Fútbol,Brighton 17+ tiros | Atlético 15+ tiros,2.79,60,normal,~38%,ganada,107.40,"Brighton 20 tiros (ganó 4-2), Atlético 15 tiros. Pagó 167.40"
 35,2027-01-02,Draftea,Fútbol,Brighton gana (PA) | Atlético gana (PA),2.91,21,normal,~43%,ganada,40.11,Brighton 4-2; Atlético arriba 2-1 (PA). Pagó 61.11
+36,2027-01-02,Draftea,Fútbol,Coventry 3+ tiros al arco | Brentford gana (PA 1) vs Palace,1.98,49,normal,~45%,pendiente,,Paga 97.02
